@@ -1,1 +1,0 @@
-This is my (nvqanh's) version of the Atom One Dark theme, with some modifications to the original, such as changing the colour of comments, darkening the activity bar, making code brighter, etc.
