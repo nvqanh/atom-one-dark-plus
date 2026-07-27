@@ -1,0 +1,18 @@
+{
+  "name": "atom-one-plus",
+  "displayName": "Atom One Dark+",
+  "version": "0.0.2",
+  "publisher": "nvqanh",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Atom One Dark+",
+        "uiTheme": "vs-dark",
+        "path": "./themes/atom-one-plus.json"
+      }
+    ]
+  }
+}
